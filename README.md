@@ -1,1 +1,15 @@
 # Whether_Event_Tracker
+# Real-Time Weather & Events Tracker
+
+## Tech Used
+- Python
+- MySQL
+- Pandas
+- Open-Meteo API
+
+## Run Steps
+
+1. Create MySQL Database
+2. Run schema.sql
+3. Add events.csv
+4. Run python etl.py
